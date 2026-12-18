@@ -1,0 +1,25 @@
+{
+  "auto": [
+    "terraform init",
+    "terraform validate",
+    "terraform plan",
+    "terraform show",
+    "terraform output",
+    "gcloud * list",
+    "gcloud * describe",
+    "curl",
+    "python -m pytest"
+  ],
+  "confirm": [
+    "terraform apply",
+    "gcloud * create",
+    "gcloud * update"
+  ],
+  "forbidden": [
+    "terraform destroy",
+    "gcloud * delete",
+    "gcloud * add-iam-policy-binding",
+    "rm -rf",
+    "git push --force"
+  ]
+}
